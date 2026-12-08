@@ -1,0 +1,16 @@
+#unq{
+    color: darkcyan;
+    font-size: 50px;
+}
+#unq-02{
+    color: darkslategray;
+    font-size: 30px;
+}
+#unq-03{
+    color: lightseagreen;
+    font-size: 40px;
+}
+.same{
+    color: teal;
+    font-family: 'Times New Roman', Times, serif;
+}

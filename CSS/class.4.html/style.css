@@ -1,0 +1,18 @@
+#heading{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aqua;
+    background-color: black;
+    text-align: center;
+}
+#studentname{
+    background-color:bisque;
+    color: black;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.btn{
+    border: 2px solid dodgerblue;
+    background-color: bisque;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}

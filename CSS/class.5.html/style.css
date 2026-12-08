@@ -1,0 +1,48 @@
+p,a{
+    font-size: 30px;
+}
+p::before{
+    content: "**";
+    color: red;
+    font-size: 50px;
+}
+p::after{
+    content: "**";
+    color: red;
+    font-size: 50px;
+}
+p::first-letter{
+    font-size: 40px;
+    color: green;
+    font-weight: bold;
+}
+p::first-line{
+    color:blue;
+}
+::selection{
+    color: white;
+    background: red;
+}
+p:first-child{
+    color: brown;
+}
+p:nth-child(odd){
+  color: green;
+}
+p:nth-child(even){
+    color: orange;
+}
+a:hover{
+    color:green;
+}
+a:visited{
+    color: red;
+}
+a:active{
+    color: yellow;
+}
+a{
+    color:purple ;
+}
+
+    

@@ -1,0 +1,32 @@
+
+
+
+
+
+
+
+div{
+    border: 2px solid red;
+font-size: 10px;
+width: 100px;
+height: 100px;
+}
+/*#container{
+    margin: 50px;
+}*/
+#container{
+    margin-top: 50px;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-left: 20px;
+}*/
+#container{
+    margin: 20px 40px;
+}
+#container{
+    margin: 20px 40px 60px 80px;
+}
+#container{
+    padding-top: 20px;
+    margin-top: 20px;
+}
